@@ -1,0 +1,3 @@
+/* BunMixer 색: 아이콘의 보라 바탕(강조), 기존 사이트 파랑·분홍과 아이콘 자홍(번짐). 대비: 흰 바탕 7.3:1, #141618 바탕 7.6:1 */
+:root{--accent:#6a2bd1;--on-accent:#ffffff;--wash-1:#4da3ff;--wash-2:#ff6fa6;--wash-3:#c33ab7}
+@media (prefers-color-scheme:dark){:root{--accent:#b896ff;--on-accent:#160a2c}}

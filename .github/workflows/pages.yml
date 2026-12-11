@@ -9,6 +9,7 @@ on:
       - privacy.html
       - support.html
       - .nojekyll
+      - assets/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -37,6 +38,7 @@ jobs:
           set -euo pipefail
           mkdir -p _site
           cp index.html privacy.html support.html .nojekyll _site/
+          cp -R assets _site/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

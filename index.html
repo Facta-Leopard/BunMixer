@@ -1,90 +1,52 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BunMixer</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #0f1118;
-      --panel: #171a24;
-      --text: #f7f7fb;
-      --muted: #b8bdca;
-      --line: rgba(255,255,255,.14);
-      --accent: #4da3ff;
-      --accent-2: #ff6fa6;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", sans-serif;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: radial-gradient(circle at 18% 8%, rgba(77,163,255,.24), transparent 30%), radial-gradient(circle at 82% 4%, rgba(255,111,166,.18), transparent 28%), var(--bg); color: var(--text); line-height: 1.6; }
-    header, main, footer { width: min(1040px, calc(100vw - 40px)); margin: 0 auto; }
-    header { min-height: 76vh; display: grid; align-content: center; gap: 28px; padding: 44px 0 32px; }
-    nav { position: absolute; top: 22px; left: 50%; transform: translateX(-50%); width: min(1040px, calc(100vw - 40px)); display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-    .brand { font-weight: 800; letter-spacing: 0; }
-    .links { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
-    a { color: inherit; text-decoration: none; }
-    .links a, .button { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; background: rgba(255,255,255,.06); }
-    h1 { margin: 0; max-width: 760px; font-size: clamp(42px, 7vw, 82px); line-height: 1.02; letter-spacing: 0; }
-    .lead { max-width: 720px; margin: 0; color: var(--muted); font-size: 19px; }
-    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .button.primary { border-color: transparent; color: #08111e; background: linear-gradient(135deg, var(--accent), var(--accent-2)); font-weight: 700; }
-    section { padding: 38px 0; border-top: 1px solid var(--line); }
-    h2 { margin: 0 0 18px; font-size: 26px; letter-spacing: 0; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-    .card { border: 1px solid var(--line); border-radius: 8px; padding: 18px; background: rgba(255,255,255,.055); }
-    .card h3 { margin: 0 0 8px; font-size: 17px; }
-    .card p, .language-list p { margin: 0; color: var(--muted); }
-    .language-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .language-list article { border-left: 3px solid var(--accent); padding-left: 14px; }
-    footer { padding: 36px 0 48px; color: var(--muted); border-top: 1px solid var(--line); }
-    @media (max-width: 760px) { nav { align-items: flex-start; flex-direction: column; } header { min-height: auto; padding-top: 120px; } .grid, .language-list { grid-template-columns: 1fr; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>BunMixer</title>
+<meta name="description" content="Keep system volume unchanged while controlling playback volume separately for supported apps.">
+<link rel="icon" href="assets/img/icon.webp">
+<link rel="stylesheet" href="assets/kit.css">
+<link rel="stylesheet" href="assets/theme.css">
+<script src="assets/site.js"></script>
+<script src="assets/kit.js"></script>
 </head>
-<body>
-  <nav aria-label="Primary navigation">
-    <a class="brand" href="index.html">BunMixer</a>
-    <div class="links">
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html">Support</a>
-      <a href="https://github.com/Facta-Leopard/BunMixer/issues">GitHub Issues</a>
-    </div>
-  </nav>
-
-  <header>
-    <h1>Per-app volume control for your Mac.</h1>
-    <p class="lead">BunMixer is a macOS menu bar utility for controlling supported app playback volume independently. Audio processing is local and temporary, and app audio is not saved or transmitted.</p>
-    <div class="actions">
-      <a class="button primary" href="support.html">Get Support</a>
-      <a class="button" href="privacy.html">Read Privacy Policy</a>
-    </div>
-  </header>
-
-  <main>
-    <section>
-      <h2>What BunMixer Does</h2>
-      <div class="grid">
-        <article class="card"><h3>Independent App Volume</h3><p>Adjust supported running apps without changing the system volume.</p></article>
-        <article class="card"><h3>Local Audio Processing</h3><p>Selected app audio is processed on your Mac only while controls are active.</p></article>
-        <article class="card"><h3>Clear Permission Flow</h3><p>System Audio Recording permission is requested only after you explicitly enable mixing or start a selected app control.</p></article>
-      </div>
-    </section>
-
-    <section>
-      <h2>Languages</h2>
-      <div class="language-list">
-        <article><h3>English</h3><p>Privacy and support information is available on the pages linked above.</p></article>
-        <article><h3>한국어</h3><p>개인정보 처리방침과 지원 안내는 위 링크의 같은 페이지 안에 포함되어 있습니다.</p></article>
-        <article><h3>日本語</h3><p>プライバシーポリシーとサポート情報は、上記リンク先の同じページ内にあります。</p></article>
-        <article><h3>简体中文</h3><p>隐私政策和支持信息包含在上方链接的同一页面中。</p></article>
-        <article><h3>繁體中文</h3><p>隱私權政策和支援資訊包含在上方連結的同一頁面中。</p></article>
-        <article><h3>Español</h3><p>La política de privacidad y la información de soporte están en las páginas enlazadas arriba.</p></article>
-        <article><h3>Deutsch</h3><p>Datenschutz- und Supportinformationen stehen auf den oben verlinkten Seiten.</p></article>
-        <article><h3>Français</h3><p>La politique de confidentialité et l'assistance sont disponibles dans les pages liées ci-dessus.</p></article>
-      </div>
-    </section>
-  </main>
-
-  <footer><p>Copyright 2026 BunMixer. All rights reserved.</p></footer>
+<body data-page="home">
+<div id="lg-nav"></div>
+<main id="top">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="BunMixer" width="128" height="128">
+<div data-l="en"><h1 class="h-hero">BunMixer</h1><p class="lead">Keep system volume unchanged while controlling playback volume separately for supported apps.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">Support</a></div><p class="plat">Mac · Menu bar app</p></div>
+<div data-l="ko"><h1 class="h-hero">BunMixer</h1><p class="lead">시스템 음량은 그대로 두고 지원되는 앱의 재생 음량을 앱별로 조절합니다.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">지원</a></div><p class="plat">Mac · 메뉴 막대 앱</p></div>
+<div data-l="ja"><h1 class="h-hero">BunMixer</h1><p class="lead">システム音量を変えずに、対応アプリの再生音量をアプリごとに調整します。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">サポート</a></div><p class="plat">Mac · メニューバーアプリ</p></div>
+<div data-l="zh-Hans"><h1 class="h-hero">BunMixer</h1><p class="lead">保持系统音量不变，分别调节受支持 App 的播放音量。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">支持</a></div><p class="plat">Mac · 菜单栏 App</p></div>
+<div data-l="zh-Hant"><h1 class="h-hero">BunMixer</h1><p class="lead">保持系統音量不變，分別調整支援 App 的播放音量。</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">支援</a></div><p class="plat">Mac · 選單列 App</p></div>
+<div data-l="es"><h1 class="h-hero">BunMixer</h1><p class="lead">Mantén el volumen del sistema y controla por separado el volumen de reproducción de las apps compatibles.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">Soporte</a></div><p class="plat">Mac · App de la barra de menús</p></div>
+<div data-l="de"><h1 class="h-hero">BunMixer</h1><p class="lead">Behält die Systemlautstärke bei und regelt die Wiedergabelautstärke unterstützter Apps separat.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">Support</a></div><p class="plat">Mac · Menüleisten-App</p></div>
+<div data-l="fr"><h1 class="h-hero">BunMixer</h1><p class="lead">Conserve le volume système tout en réglant séparément le volume de lecture des apps compatibles.</p><div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunmixer/id6785348274">App Store</a><a class="gbtn" href="support.html">Assistance</a></div><p class="plat">Mac · App de la barre des menus</p></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div data-l="en"><h2 class="h-l center">Per-app volume control for your Mac.</h2><p class="sec-sub">BunMixer is a macOS menu bar utility for controlling supported app playback volume independently.</p><div class="gcard feat"><div><h3>Independent App Volume</h3><p>Adjust supported running apps without changing the system volume.</p></div><div><h3>Local Audio Processing</h3><p>Selected app audio is processed on your Mac only while controls are active.</p></div><div><h3>Clear Permission Flow</h3><p>System Audio Recording permission is requested only after you explicitly enable mixing or start a selected app control.</p></div><div><h3>Stop at any time</h3><p>Pause Mixing, Reset All or turning mixing off in settings stops active processing.</p></div></div></div>
+<div data-l="ko"><h2 class="h-l center">Mac에서 앱마다 따로 음량을 조절합니다.</h2><p class="sec-sub">BunMixer는 지원되는 앱의 재생 음량을 따로 조절하는 macOS 메뉴 막대 유틸리티입니다.</p><div class="gcard feat"><div><h3>앱별 독립 음량</h3><p>시스템 음량은 그대로 두고 실행 중인 지원 앱의 음량을 조절합니다.</p></div><div><h3>로컬 오디오 처리</h3><p>선택한 앱의 오디오는 조절이 켜져 있는 동안에만 Mac에서 처리됩니다.</p></div><div><h3>분명한 권한 흐름</h3><p>시스템 오디오 녹음 권한은 믹싱을 직접 켜거나 선택한 앱 조절을 시작한 뒤에만 요청합니다.</p></div><div><h3>언제든 멈추기</h3><p>믹싱 일시 정지, 전체 초기화, 설정의 믹싱 끄기로 처리를 바로 멈출 수 있습니다.</p></div></div></div>
+<div data-l="ja"><h2 class="h-l center">Mac で、アプリごとに音量を。</h2><p class="sec-sub">BunMixer は、対応アプリの再生音量を個別に調整する macOS のメニューバーユーティリティです。</p><div class="gcard feat"><div><h3>アプリごとの音量</h3><p>システム音量を変えずに、起動中の対応アプリの音量を調整します。</p></div><div><h3>ローカルで処理</h3><p>選んだアプリのオーディオは、調整中だけ Mac 上で処理されます。</p></div><div><h3>わかりやすい権限</h3><p>システムオーディオ録音の権限は、ミキシングを有効にするか、選んだアプリの調整を始めたときにだけ求めます。</p></div><div><h3>いつでも停止</h3><p>ミキシングの一時停止、すべてリセット、設定でのミキシング無効化で処理を止められます。</p></div></div></div>
+<div data-l="zh-Hans"><h2 class="h-l center">在 Mac 上按 App 控制音量。</h2><p class="sec-sub">BunMixer 是一款 macOS 菜单栏工具，可单独控制受支持 App 的播放音量。</p><div class="gcard feat"><div><h3>独立 App 音量</h3><p>在不改变系统音量的情况下，调节正在运行的受支持 App。</p></div><div><h3>本地音频处理</h3><p>所选 App 的音频仅在控制开启期间在你的 Mac 上处理。</p></div><div><h3>清晰的权限流程</h3><p>只有在你明确启用混音或开始控制所选 App 后，才会请求系统音频录制权限。</p></div><div><h3>随时停止</h3><p>使用暂停混音、全部重置，或在设置中停用混音，即可停止处理。</p></div></div></div>
+<div data-l="zh-Hant"><h2 class="h-l center">在 Mac 上分別控制各 App 音量。</h2><p class="sec-sub">BunMixer 是一款 macOS 選單列工具，可分別控制支援 App 的播放音量。</p><div class="gcard feat"><div><h3>獨立 App 音量</h3><p>在不改變系統音量的情況下，調整正在執行的支援 App。</p></div><div><h3>本機音訊處理</h3><p>所選 App 的音訊僅在控制開啟期間於你的 Mac 上處理。</p></div><div><h3>清楚的權限流程</h3><p>只有在你明確啟用混音或開始控制所選 App 後，才會要求系統音訊錄製權限。</p></div><div><h3>隨時停止</h3><p>使用暫停混音、全部重置，或在設定中停用混音，即可停止處理。</p></div></div></div>
+<div data-l="es"><h2 class="h-l center">Volumen por app para tu Mac.</h2><p class="sec-sub">BunMixer es una utilidad de la barra de menús de macOS para controlar por separado el volumen de reproducción de las apps compatibles.</p><div class="gcard feat"><div><h3>Volumen independiente por app</h3><p>Ajusta las apps compatibles abiertas sin cambiar el volumen del sistema.</p></div><div><h3>Procesamiento de audio local</h3><p>El audio de la app seleccionada se procesa en tu Mac solo mientras los controles están activos.</p></div><div><h3>Permisos claros</h3><p>El permiso de Grabación de audio del sistema solo se pide después de activar la mezcla o iniciar el control de una app.</p></div><div><h3>Detén cuando quieras</h3><p>Pausar mezcla, Restablecer todo o desactivar la mezcla en los ajustes detiene el procesamiento.</p></div></div></div>
+<div data-l="de"><h2 class="h-l center">Lautstärke pro App für deinen Mac.</h2><p class="sec-sub">BunMixer ist ein macOS-Menüleisten-Dienstprogramm, das die Wiedergabelautstärke unterstützter Apps einzeln regelt.</p><div class="gcard feat"><div><h3>Unabhängige App-Lautstärke</h3><p>Regle laufende unterstützte Apps, ohne die Systemlautstärke zu ändern.</p></div><div><h3>Lokale Audioverarbeitung</h3><p>Audio der ausgewählten App wird nur auf deinem Mac verarbeitet, solange die Steuerung aktiv ist.</p></div><div><h3>Klare Berechtigungen</h3><p>Die Berechtigung für Systemaudioaufnahme wird erst angefragt, wenn du das Mischen aktivierst oder die Steuerung einer App startest.</p></div><div><h3>Jederzeit stoppen</h3><p>Mischen pausieren, Alle zurücksetzen oder Mischen in den Einstellungen deaktivieren stoppt die Verarbeitung.</p></div></div></div>
+<div data-l="fr"><h2 class="h-l center">Le volume app par app sur votre Mac.</h2><p class="sec-sub">BunMixer est un utilitaire de la barre des menus de macOS qui règle séparément le volume de lecture des apps compatibles.</p><div class="gcard feat"><div><h3>Volume indépendant par app</h3><p>Réglez les apps compatibles ouvertes sans changer le volume système.</p></div><div><h3>Traitement audio local</h3><p>L’audio de l’app choisie est traité sur votre Mac uniquement pendant que les réglages sont actifs.</p></div><div><h3>Autorisations claires</h3><p>L’autorisation d’enregistrement de l’audio système n’est demandée qu’après avoir activé le mixage ou lancé le contrôle d’une app.</p></div><div><h3>Arrêt à tout moment</h3><p>Mettre le mixage en pause, Tout réinitialiser ou désactiver le mixage dans les réglages arrête le traitement.</p></div></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div data-l="en"><h2 class="h-l center">Your audio stays on your Mac.</h2><p class="sec-sub">Audio processing is local and temporary, and app audio is not saved or transmitted.</p><div class="gcard facts"><div class="row"><strong>Audio</strong><span>Processed locally, never saved</span></div><div class="row"><strong>Network</strong><span>Nothing transmitted</span></div><div class="row"><strong>Third parties</strong><span>No data shared</span></div><div class="row"><strong>Stored on your Mac</strong><span>Per-app volume settings only</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Support</a> · <a class="lnk" href="privacy.html">Privacy Policy</a></p></div>
+<div data-l="ko"><h2 class="h-l center">오디오는 Mac 밖으로 나가지 않습니다.</h2><p class="sec-sub">오디오 처리는 로컬에서 일시적으로만 이뤄지며, 앱 오디오는 저장되거나 전송되지 않습니다.</p><div class="gcard facts"><div class="row"><strong>오디오</strong><span>로컬 처리, 저장 안 함</span></div><div class="row"><strong>네트워크</strong><span>전송 없음</span></div><div class="row"><strong>제3자</strong><span>공유 없음</span></div><div class="row"><strong>Mac에 저장</strong><span>앱별 음량 설정만</span></div></div><p class="sec-more"><a class="lnk" href="support.html">지원</a> · <a class="lnk" href="privacy.html">개인정보 처리방침</a></p></div>
+<div data-l="ja"><h2 class="h-l center">オーディオは Mac の外に出ません。</h2><p class="sec-sub">オーディオ処理はローカルで一時的に行われ、アプリのオーディオが保存・送信されることはありません。</p><div class="gcard facts"><div class="row"><strong>オーディオ</strong><span>ローカル処理、保存なし</span></div><div class="row"><strong>ネットワーク</strong><span>送信なし</span></div><div class="row"><strong>第三者</strong><span>共有なし</span></div><div class="row"><strong>Mac に保存</strong><span>アプリ別の音量設定のみ</span></div></div><p class="sec-more"><a class="lnk" href="support.html">サポート</a> · <a class="lnk" href="privacy.html">プライバシーポリシー</a></p></div>
+<div data-l="zh-Hans"><h2 class="h-l center">音频留在你的 Mac 上。</h2><p class="sec-sub">音频处理在本地临时进行，App 音频不会被保存或传输。</p><div class="gcard facts"><div class="row"><strong>音频</strong><span>本地处理，从不保存</span></div><div class="row"><strong>网络</strong><span>不传输任何内容</span></div><div class="row"><strong>第三方</strong><span>不共享数据</span></div><div class="row"><strong>保存在 Mac 上</strong><span>仅按 App 音量设置</span></div></div><p class="sec-more"><a class="lnk" href="support.html">支持</a> · <a class="lnk" href="privacy.html">隐私政策</a></p></div>
+<div data-l="zh-Hant"><h2 class="h-l center">音訊留在你的 Mac 上。</h2><p class="sec-sub">音訊處理在本機暫時進行，App 音訊不會被儲存或傳輸。</p><div class="gcard facts"><div class="row"><strong>音訊</strong><span>本機處理，從不儲存</span></div><div class="row"><strong>網路</strong><span>不傳輸任何內容</span></div><div class="row"><strong>第三方</strong><span>不分享資料</span></div><div class="row"><strong>儲存在 Mac 上</strong><span>僅各 App 音量設定</span></div></div><p class="sec-more"><a class="lnk" href="support.html">支援</a> · <a class="lnk" href="privacy.html">隱私權政策</a></p></div>
+<div data-l="es"><h2 class="h-l center">Tu audio se queda en tu Mac.</h2><p class="sec-sub">El procesamiento de audio es local y temporal, y el audio de las apps no se guarda ni se transmite.</p><div class="gcard facts"><div class="row"><strong>Audio</strong><span>Procesado localmente, nunca guardado</span></div><div class="row"><strong>Red</strong><span>No se transmite nada</span></div><div class="row"><strong>Terceros</strong><span>No se comparten datos</span></div><div class="row"><strong>Guardado en tu Mac</strong><span>Solo ajustes de volumen por app</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Soporte</a> · <a class="lnk" href="privacy.html">Política de privacidad</a></p></div>
+<div data-l="de"><h2 class="h-l center">Dein Audio bleibt auf deinem Mac.</h2><p class="sec-sub">Die Audioverarbeitung erfolgt lokal und nur vorübergehend; App-Audio wird weder gespeichert noch übertragen.</p><div class="gcard facts"><div class="row"><strong>Audio</strong><span>Lokal verarbeitet, nie gespeichert</span></div><div class="row"><strong>Netzwerk</strong><span>Keine Übertragung</span></div><div class="row"><strong>Dritte</strong><span>Keine Datenweitergabe</span></div><div class="row"><strong>Auf deinem Mac gespeichert</strong><span>Nur Lautstärke-Einstellungen pro App</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Support</a> · <a class="lnk" href="privacy.html">Datenschutzerklärung</a></p></div>
+<div data-l="fr"><h2 class="h-l center">Votre audio reste sur votre Mac.</h2><p class="sec-sub">Le traitement audio est local et temporaire ; l’audio des apps n’est ni enregistré ni transmis.</p><div class="gcard facts"><div class="row"><strong>Audio</strong><span>Traité localement, jamais enregistré</span></div><div class="row"><strong>Réseau</strong><span>Aucune transmission</span></div><div class="row"><strong>Tiers</strong><span>Aucun partage de données</span></div><div class="row"><strong>Enregistré sur votre Mac</strong><span>Réglages de volume par app uniquement</span></div></div><p class="sec-more"><a class="lnk" href="support.html">Assistance</a> · <a class="lnk" href="privacy.html">Politique de confidentialité</a></p></div>
+</div></section>
+</main>
+<div id="lg-foot"></div>
 </body>
 </html>
