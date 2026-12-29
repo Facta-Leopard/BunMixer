@@ -18,6 +18,7 @@
     language.value = LG.lang;
     language.setAttribute('aria-label', link.dataset.language);
     title.textContent = link.dataset.title;
+    modal.querySelector('#fleo-hint').textContent = link.dataset.hint;
     close.setAttribute('aria-label', link.dataset.close);
     outside.textContent = link.dataset.external + ' ↗';
     outside.href = link.href;
@@ -26,21 +27,35 @@
     }
   }
 
+  function openBoard() {
+    if (modal.open || !modal.showModal) return;
+    modal.showModal();
+    // Retain any unsent draft when the dialog is reopened.
+    if (!frame.hasAttribute('src')) frame.src = trigger().href;
+    close.focus();
+  }
+
+  function openRequestedBoard() {
+    if (location.hash === '#board') openBoard();
+  }
+
   for (const link of triggers) {
     link.addEventListener('click', event => {
       if (!modal.showModal || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
       event.preventDefault();
-      modal.showModal();
-      // The board opens on demand. Keep the same frame for unsent drafts.
-      if (!frame.hasAttribute('src')) frame.src = link.href;
-      close.focus();
+      openBoard();
     });
   }
   close.addEventListener('click', () => modal.close());
   modal.addEventListener('click', event => {
     if (event.target === modal) modal.close();
   });
-  modal.addEventListener('close', () => trigger().focus({preventScroll: true}));
+  modal.addEventListener('close', () => {
+    if (location.hash === '#board') {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    }
+    trigger().focus({preventScroll: true});
+  });
   language.addEventListener('change', () => LG.setLang(language.value));
   document.addEventListener('lg:lang', syncLanguage);
   frame.addEventListener('load', syncLanguage);
@@ -51,4 +66,6 @@
     if (code && code !== LG.lang) LG.setLang(code);
   });
   syncLanguage();
+  window.addEventListener('hashchange', openRequestedBoard);
+  openRequestedBoard();
 })();

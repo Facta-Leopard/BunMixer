@@ -9,9 +9,9 @@
 <link rel="icon" href="assets/img/icon.webp">
 <link rel="stylesheet" href="assets/kit.css?v=3">
 <link rel="stylesheet" href="assets/theme.css?v=3">
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
 <script src="assets/kit.js?v=3"></script>
-<script defer src="assets/support.js?v=1"></script>
+<script defer src="assets/support.js?v=2"></script>
 <style>
 .faq { max-width:848px; margin:24px auto 0 }
 .contact .email { font-weight:650; font-size:19px; overflow-wrap:anywhere }
@@ -28,6 +28,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   padding:0; border:0; background:transparent; color:var(--label); border-radius:var(--r-card) }
 #fleo-dialog::backdrop { background:rgb(8 10 22 / .52); backdrop-filter:blur(8px) }
 .board-panel { padding:0 11px 11px }
+.board-hint { margin:0 12px 10px; font-size:13px; line-height:1.4; color:var(--label-2) }
 .board-head { display:flex; align-items:center; gap:14px; padding:12px 5px 12px 12px; flex-wrap:wrap }
 .board-head strong { margin-right:auto; font-size:18px }
 .board-head a { font-size:14px }
@@ -35,7 +36,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   background:var(--control); color:var(--label); padding:6px 8px }
 .board-head button { width:36px; height:36px; padding:0; line-height:1; font-size:24px }
 .fleo-board { width:100%; max-width:900px; margin:0 auto; overflow:hidden; border-radius:17px; background:var(--control) }
-.fleo-board iframe { display:block; width:100%; height:640px; max-height:calc(100dvh - 108px); border:0 }
+.fleo-board iframe { display:block; width:100%; height:640px; max-height:calc(100dvh - 136px); border:0 }
 @media (max-width:600px) {
   #fleo-dialog { width:calc(100vw - 12px) }
   .board-panel { padding:0 5px 5px }
@@ -43,12 +44,12 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   .board-head strong { width:100%; font-size:16px }
   .board-head button { margin-left:auto }
   .board-head a { font-size:13px }
-  .fleo-board iframe { height:80vh; max-height:calc(100dvh - 124px) }
+  .fleo-board iframe { height:80vh; max-height:calc(100dvh - 180px) }
 }
 @media (prefers-reduced-transparency:reduce) { .board-panel { background:var(--surface) } }
 </style>
 </head>
-<body data-page="support">
+<body id="board" data-page="support">
 <div id="lg-nav"></div>
 <main id="top">
 <div class="wrap">
@@ -58,7 +59,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>For a private reply, email the developer with your BunMixer and macOS versions and a short description of the issue.</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=en" data-board data-title="FLEO board" data-close="Close" data-external="Open in browser" data-language="Language" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Questions & reports</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=en" data-board data-hint="Public board. Start the title with [BunMixer]. Posts show your country and part of your IP address." data-title="FLEO board" data-close="Close" data-external="Open in browser" data-language="Language" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Questions & reports</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">Open GitHub Issues</a>
   </div>
   <p class="note">The FLEO board and GitHub Issues are public. The board displays your country and part of your IP address with posts. Keep personal information out of public reports.</p>
@@ -79,7 +80,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>비공개 문의는 이메일로 보내 주세요. BunMixer와 macOS 버전, 문제가 발생한 상황을 알려 주시면 도움이 됩니다.</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=ko" data-board data-title="FLEO 게시판" data-close="닫기" data-external="새 창에서 열기" data-language="언어" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>문의·제보</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=ko" data-board data-hint="공개 게시판입니다. 제목에 [BunMixer]를 적어 주세요. 글에는 국가와 IP 주소 일부가 표시됩니다." data-title="FLEO 게시판" data-close="닫기" data-external="새 창에서 열기" data-language="언어" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>문의·제보</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">GitHub Issues 열기</a>
   </div>
   <p class="note">FLEO 게시판과 GitHub Issues는 공개됩니다. 게시판 글에는 국가와 IP 주소 일부가 표시되니 개인정보는 적지 마세요.</p>
@@ -100,7 +101,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>非公開のご相談は、BunMixerとmacOSのバージョン、問題の状況を添えてメールでお送りください。</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=ja" data-board data-title="FLEO 掲示板" data-close="閉じる" data-external="別のタブで開く" data-language="言語" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>お問い合わせ・報告</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=ja" data-board data-hint="公開掲示板です。件名に [BunMixer] を入れてください。投稿には国とIPアドレスの一部が表示されます。" data-title="FLEO 掲示板" data-close="閉じる" data-external="別のタブで開く" data-language="言語" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>お問い合わせ・報告</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">GitHub Issues を開く</a>
   </div>
   <p class="note">FLEO掲示板とGitHub Issuesは公開されます。掲示板の投稿には国とIPアドレスの一部が表示されます。個人情報は書き込まないでください。</p>
@@ -121,7 +122,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>如需私下联系，请发送电子邮件，注明 BunMixer 和 macOS 版本以及问题发生时的情况。</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=zh" data-board data-title="FLEO 留言板" data-close="关闭" data-external="在新标签页中打开" data-language="语言" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>咨询与反馈</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=zh" data-board data-hint="公开留言板。请在标题中注明 [BunMixer]。帖子会显示国家或地区及部分 IP 地址。" data-title="FLEO 留言板" data-close="关闭" data-external="在新标签页中打开" data-language="语言" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>咨询与反馈</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">打开 GitHub Issues</a>
   </div>
   <p class="note">FLEO 留言板与 GitHub Issues 均为公开平台。发帖会显示国家或地区和部分 IP 地址，请勿发布个人信息。</p>
@@ -142,7 +143,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>若要私下聯絡，請寄電子郵件，註明 BunMixer 和 macOS 版本並說明發生問題的情況。</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=zh-TW" data-board data-title="FLEO 留言板" data-close="關閉" data-external="在新分頁開啟" data-language="語言" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>詢問與回報</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=zh-TW" data-board data-hint="公開留言板。請在標題中註明 [BunMixer]。貼文會顯示國家或地區和部分 IP 位址。" data-title="FLEO 留言板" data-close="關閉" data-external="在新分頁開啟" data-language="語言" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>詢問與回報</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">開啟 GitHub Issues</a>
   </div>
   <p class="note">FLEO 留言板與 GitHub Issues 皆為公開平台。發文會顯示國家或地區和部分 IP 位址，請勿張貼個人資料。</p>
@@ -163,7 +164,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>Para consultas privadas, envía un correo con las versiones de BunMixer y macOS y una breve descripción del problema.</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=es" data-board data-title="Tablón de FLEO" data-close="Cerrar" data-external="Abrir en otra pestaña" data-language="Idioma" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Consultas y avisos</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=es" data-board data-hint="Tablón público. Incluye [BunMixer] en el título. Se muestran tu país y parte de tu dirección IP." data-title="Tablón de FLEO" data-close="Cerrar" data-external="Abrir en otra pestaña" data-language="Idioma" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Consultas y avisos</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">Abrir GitHub Issues</a>
   </div>
   <p class="note">El tablón de FLEO y GitHub Issues son públicos. Las publicaciones del tablón muestran tu país y parte de tu dirección IP. No incluyas datos personales.</p>
@@ -184,7 +185,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>Sende für private Anfragen eine E-Mail mit der BunMixer- und macOS-Version und einer kurzen Fehlerbeschreibung.</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=de" data-board data-title="FLEO-Forum" data-close="Schließen" data-external="In neuem Tab öffnen" data-language="Sprache" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Fragen und Meldungen</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=de" data-board data-hint="Öffentliches Forum. Schreibe [BunMixer] in den Titel. Beiträge zeigen dein Land und einen Teil deiner IP-Adresse." data-title="FLEO-Forum" data-close="Schließen" data-external="In neuem Tab öffnen" data-language="Sprache" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Fragen und Meldungen</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">GitHub Issues öffnen</a>
   </div>
   <p class="note">Das FLEO-Forum und GitHub Issues sind öffentlich. Bei Beiträgen im Forum werden Land und Teile der IP-Adresse angezeigt. Poste keine persönlichen Daten.</p>
@@ -205,7 +206,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
   <a class="lnk email" href="mailto:shteosis@gmail.com?subject=BunMixer%20Support">shteosis@gmail.com</a>
   <p>Pour un échange privé, envoyez un e-mail avec les versions de BunMixer et de macOS ainsi qu’une brève description du problème.</p>
   <div class="cta-row">
-    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=fr" data-board data-title="Forum FLEO" data-close="Fermer" data-external="Ouvrir dans un autre onglet" data-language="Langue" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Questions et signalements</a>
+    <a class="btn" href="https://board.129-225-142-139.sslip.io/?lang=fr" data-board data-hint="Forum public. Ajoutez [BunMixer] au titre. Le pays et une partie de l’adresse IP sont visibles." data-title="Forum FLEO" data-close="Fermer" data-external="Ouvrir dans un autre onglet" data-language="Langue" aria-haspopup="dialog" aria-controls="fleo-dialog" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg>Questions et signalements</a>
     <a class="gbtn" href="https://github.com/Facta-Leopard/BunMixer/issues" target="_blank" rel="noopener noreferrer">Ouvrir GitHub Issues</a>
   </div>
   <p class="note">Le forum FLEO et GitHub Issues sont publics. Le forum affiche votre pays et une partie de votre adresse IP avec vos publications. Évitez les données personnelles.</p>
@@ -239,6 +240,7 @@ html:has(#fleo-dialog[open]) { overflow:hidden }
       <a class="lnk" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"></a>
       <button class="gbtn" autofocus type="button" aria-label="Close">×</button>
     </div>
+    <p class="board-hint" id="fleo-hint"></p>
     <div class="fleo-board">
       <iframe title="FLEO BBS" loading="lazy" referrerpolicy="no-referrer"></iframe>
     </div>

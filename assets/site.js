@@ -154,7 +154,11 @@ window.SITE = {
       }
     },
     {
-      "href": "https://github.com/Facta-Leopard/BunMixer/issues",
+      get href() {
+        return document.body.dataset.page === 'support'
+          ? '#board'
+          : 'support.html?lang=' + encodeURIComponent(window.LG.lang) + '#board';
+      },
       "label": {
         "en": "Contact",
         "ko": "문의",
