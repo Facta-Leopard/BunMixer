@@ -16,109 +16,133 @@
 <div id="lg-nav"></div>
 <main id="top">
 <div class="wrap">
-<header class="page-head"><h1 class="h-l">BunMixer Privacy Policy</h1><p class="meta">Last updated: 2026-06-23</p><p class="lead">This page contains the privacy policy in all currently supported languages. BunMixer processes selected app audio locally and temporarily on your Mac. Audio is not saved or transmitted.</p></header>
+<header class="page-head"><h1 class="h-l">BunMixer Privacy Policy</h1><p class="meta">Last updated: 2026-12-29</p><p class="lead">This page contains the privacy policy in all currently supported languages. BunMixer processes selected app audio locally and temporarily on your Mac. Audio is not saved or transmitted.</p></header>
 <div data-l="en" id="en" lang="en">
 <article class="gcard doc prose">
 <h2>English</h2>
 <h3>Data Stored Locally</h3>
-<p>BunMixer stores local app settings in the app sandbox container only when needed to restore a non-default per-app volume or mute choice. Stored local settings can include bundle identifier, app display name, volume percentage, mute state, last-seen date, updated date, output device UID when needed, and local preferences such as Launch at Login, helper process visibility, onboarding completion, mixing enablement, and whether System Audio Recording permission was previously confirmed by a successful local tap start for automatic restore.</p>
+<p>BunMixer keeps non-default volume and mute settings in a local profile. Apps at 100% with mute off have no profile entry. Preferences separately retain global shortcut settings and identifiers of apps hidden from the menu bar, even after Reset All. Change those preferences in Settings or choose Show All in Menu Bar to clear the hidden list.</p>
+<p>Stored local settings can include bundle identifier, app display name, volume percentage, mute state, last-seen date, updated date, output device UID when needed for local device-scoped mixer settings, and local app preferences such as Launch at Login, helper process visibility, onboarding completion, mixing enablement, and whether System Audio Recording permission was previously confirmed by a successful local tap start for automatic restore.</p>
 <h3>Data Not Collected</h3>
 <p>BunMixer does not collect, save, transmit, upload, analyze, transcribe, or share audio content, audio recordings, waveforms, browser URLs, window titles, user accounts, contacts, location, advertising identifiers, transcripts, or app usage statistics.</p>
+<h3>Siri and Shortcuts (BunMixer 2.1 and later)</h3>
+<p>When you use these optional actions, macOS sends BunMixer the action and any app name or volume you supply. BunMixer matches the name locally, applies the same settings as the mixer, and returns a result or general status. It receives no voice recording and keeps no command history. Apple may process Siri requests on or off your device. Manage Siri in System Settings and saved shortcuts in Shortcuts. <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Apple’s Siri privacy information</a></p>
 <h3>Network Transfer And Third Parties</h3>
 <p>BunMixer does not transmit app audio or settings over the network and does not share audio, settings, identifiers, usage data, diagnostics, or any other app data with third parties. The app bundle includes PrivacyInfo.xcprivacy with tracking disabled, no tracking domains, no collected data types, and a UserDefaults required-reason API declaration.</p>
 <h3>Deletion And Permission Control</h3>
-<p>Deleting the app removes the sandbox container. Reset All stops active processing, deletes the local volume profile, and clears the local automatic-restore permission confirmation. Users can revoke System Audio Recording permission in System Settings or stop processing with Pause Mixing, Reset All, or by disabling mixing.</p>
+<p>Local settings are stored in the app sandbox container, and removing the app together with its sandbox container removes that local data. Reset All stops active processing, restores in-memory app volume controls to defaults, deletes the local volume profile file, and clears the local automatic-restore permission confirmation. Users can revoke System Audio Recording permission in System Settings or stop active processing with Pause Mixing, Reset All, or by disabling mixing in app settings.</p>
 </article>
 </div>
 <div data-l="ko" id="ko" lang="ko">
 <article class="gcard doc prose">
 <h2>한국어</h2>
 <h3>로컬에 저장되는 데이터</h3>
-<p>BunMixer는 기본값이 아닌 앱별 볼륨 또는 음소거 선택을 복원해야 할 때에만 앱 샌드박스 컨테이너에 로컬 앱 설정을 저장합니다. 저장될 수 있는 설정에는 번들 식별자, 앱 표시 이름, 볼륨 백분율, 음소거 상태, 마지막 감지 날짜, 업데이트 날짜, 필요한 경우 출력 장치 UID, 로그인 시 실행, 헬퍼 프로세스 표시, 온보딩 완료, 믹싱 활성화, 자동 복원을 위해 시스템 오디오 녹음 권한이 성공한 로컬 tap 시작으로 이전에 확인되었는지 여부가 포함될 수 있습니다.</p>
+<p>BunMixer는 앱별 음량과 음소거 설정이 기본값과 다를 때만 로컬 프로필에 저장합니다. 음량이 100%이고 음소거가 꺼진 앱은 프로필에 남지 않습니다. 전역 단축키 설정과 메뉴 막대에서 숨긴 앱의 식별자는 별도 환경설정에 보관되며 전체 초기화 후에도 유지됩니다. 설정에서 전역 단축키를 켜거나 끌 수 있으며, ‘모두 메뉴막대에 표시’로 숨김 목록을 지울 수 있습니다.</p>
+<p>프로필에는 앱의 번들 식별자와 표시 이름, 음량, 음소거 여부, 마지막 감지 시각과 변경 시각이 저장될 수 있습니다. 출력 장치별로 설정을 복원할 때는 장치 식별자(UID)도 사용합니다. 로그인 시 실행, 보조 프로세스 표시, 초기 설정 완료 및 믹싱 활성화 여부도 이 Mac에 저장합니다. 자동 복원을 위해 시스템 오디오 녹음 권한으로 오디오 제어에 성공한 적이 있는지도 기억합니다.</p>
 <h3>수집하지 않는 데이터</h3>
 <p>BunMixer는 오디오 콘텐츠, 오디오 녹음, 파형, 브라우저 URL, 윈도우 제목, 사용자 계정, 연락처, 위치, 광고 식별자, 전사문 또는 앱 사용 통계를 수집, 저장, 전송, 업로드, 분석, 전사 또는 공유하지 않습니다.</p>
+<h3>Siri 및 단축어 (BunMixer 2.1 이상)</h3>
+<p>Siri나 단축어를 사용할 때 macOS는 요청한 동작과 입력한 앱 이름 또는 음량을 BunMixer에 전달합니다. BunMixer는 이 Mac에서 앱을 찾아 믹서와 같은 방식으로 설정을 적용하고 처리 결과나 일반적인 믹서 상태를 반환합니다. BunMixer는 음성 녹음을 받지 않으며 명령 기록을 남기지 않습니다. Apple은 Siri 요청을 기기 또는 외부 서버에서 처리할 수 있습니다. Siri는 시스템 설정에서, 저장한 단축어는 단축어 앱에서 관리할 수 있습니다. <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Apple의 Siri 개인정보 보호 안내</a></p>
 <h3>네트워크 전송 및 제3자 공유</h3>
 <p>BunMixer는 앱 오디오나 설정을 네트워크로 전송하지 않으며, 오디오, 설정, 식별자, 사용 데이터, 진단 정보 또는 기타 앱 데이터를 제3자와 공유하지 않습니다. 앱 번들에는 추적 비활성화, 추적 도메인 없음, 수집 데이터 유형 없음, UserDefaults 필수 사유 API 선언을 포함한 PrivacyInfo.xcprivacy가 포함되어 있습니다.</p>
 <h3>삭제 및 권한 제어</h3>
-<p>앱을 삭제하면 샌드박스 컨테이너가 제거됩니다. 전체 초기화는 활성 처리를 중지하고 로컬 볼륨 프로필을 삭제하며 로컬 자동 복원 권한 확인 값을 지웁니다. 사용자는 시스템 설정에서 시스템 오디오 녹음 권한을 철회하거나, 믹싱 일시 정지, 전체 초기화 또는 믹싱 비활성화로 처리를 중지할 수 있습니다.</p>
+<p>로컬 설정은 앱 샌드박스 컨테이너에 저장되며, 앱과 해당 샌드박스 컨테이너를 함께 제거하면 이 로컬 데이터도 제거됩니다. 전체 초기화는 활성 처리를 중지하고, 메모리의 앱 볼륨 제어를 기본값으로 되돌리며, 로컬 볼륨 프로필 파일을 삭제하고, 로컬 자동 복원 권한 확인 값을 지웁니다. 사용자는 시스템 설정에서 시스템 오디오 녹음 권한을 철회하거나, 믹싱 일시 정지, 전체 초기화 또는 앱 설정의 믹싱 비활성화로 활성 처리를 중지할 수 있습니다.</p>
 </article>
 </div>
 <div data-l="ja" id="ja" lang="ja">
 <article class="gcard doc prose">
 <h2>日本語</h2>
 <h3>ローカルに保存されるデータ</h3>
-<p>BunMixerは、既定値ではないアプリ別の音量またはミュート設定を復元する必要がある場合にのみ、アプリのサンドボックスコンテナ内にローカル設定を保存します。保存される可能性がある設定には、バンドル識別子、アプリ表示名、音量パーセンテージ、ミュート状態、最終検出日時、更新日時、必要な場合の出力デバイスUID、ログイン時に起動、ヘルパープロセス表示、オンボーディング完了、ミキシング有効化、自動復元のためにシステムオーディオ録音権限が成功したローカルtap開始によって以前に確認されたかどうかが含まれます。</p>
+<p>BunMixerは音量と消音の設定が既定値と異なる場合にのみローカルプロファイルに保存します。音量100%で消音がオフのアプリは記録されません。グローバルショートカット設定とメニューバーで非表示にしたアプリの識別子は別に保存され、すべてリセットした後も残ります。設定でショートカットを変更し、すべてのアプリを再表示すると非表示リストを消去できます。</p>
+<p>保存される可能性があるローカル設定には、バンドル識別子、アプリ表示名、音量パーセンテージ、ミュート状態、最後に検出された日時、更新日時、ローカルの出力デバイス別ミキサー設定に必要な出力デバイスUID、ログイン時に起動、ヘルパープロセス表示、オンボーディング完了、ミキシング有効化、自動復元のためにシステムオーディオ録音権限が成功したローカルtap開始によって以前に確認されたかどうかが含まれる場合があります。</p>
 <h3>収集しないデータ</h3>
 <p>BunMixerは、オーディオコンテンツ、録音、波形、ブラウザURL、ウィンドウタイトル、ユーザーアカウント、連絡先、位置情報、広告識別子、文字起こし、アプリ使用統計を収集、保存、送信、アップロード、分析、文字起こし、共有しません。</p>
+<h3>Siriとショートカット（BunMixer 2.1以降）</h3>
+<p>この任意の機能を使うと、macOSは操作と指定したアプリ名や音量をBunMixerに渡します。BunMixerはこのMac上でアプリを照合し、ミキサーと同じ設定を適用して結果や全体の状態を返します。音声録音は受け取らず、コマンド履歴も保存しません。AppleはSiriへのリクエストをデバイス上または外部で処理する場合があります。Siriはシステム設定で、保存済みのショートカットはショートカットアプリで管理できます。 <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">AppleのSiriのプライバシー情報</a></p>
 <h3>ネットワーク転送と第三者共有</h3>
 <p>BunMixerはアプリのオーディオや設定をネットワークで送信せず、オーディオ、設定、識別子、使用データ、診断情報、その他のアプリデータを第三者と共有しません。アプリにはPrivacyInfo.xcprivacyが含まれ、追跡無効、追跡ドメインなし、収集データタイプなし、UserDefaults必須理由API宣言が含まれます。</p>
 <h3>削除と権限制御</h3>
-<p>アプリを削除するとサンドボックスコンテナが削除されます。すべてリセットは処理を停止し、ローカル音量プロファイルを削除し、自動復元権限確認を消去します。ユーザーはシステム設定でシステムオーディオ録音権限を取り消すか、ミキシングの一時停止、すべてリセット、ミキシング無効化で処理を停止できます。</p>
+<p>ローカル設定はアプリのサンドボックスコンテナに保存され、アプリとそのサンドボックスコンテナを一緒に削除すると、そのローカルデータも削除されます。すべてリセットは、アクティブな処理を停止し、メモリ上のアプリ音量制御を既定値に戻し、ローカル音量プロファイルファイルを削除し、ローカルの自動復元権限確認を消去します。ユーザーはシステム設定でシステムオーディオ録音権限を取り消すか、ミキシングの一時停止、すべてリセット、またはアプリ設定でミキシングを無効にしてアクティブな処理を停止できます。</p>
 </article>
 </div>
 <div data-l="zh-Hans" id="zh-hans" lang="zh-Hans">
 <article class="gcard doc prose">
 <h2>简体中文</h2>
 <h3>本地存储的数据</h3>
-<p>BunMixer 仅在需要恢复非默认的按 App 音量或静音选择时，才会在 App 沙盒容器中存储本地设置。可能存储的设置包括 bundle 标识符、App 显示名称、音量百分比、静音状态、最后发现日期、更新日期、需要时的输出设备 UID，以及登录时启动、显示辅助进程、完成引导、启用混音、系统音频录制权限是否曾通过成功的本地 tap 启动确认以用于自动恢复等偏好设置。</p>
+<p>BunMixer 仅在音量或静音设置偏离默认值时将其存入本地配置文件。音量为 100% 且未静音的应用不会写入配置文件。全局快捷键设置和菜单栏中隐藏的应用标识符单独保存，全部重置后仍会保留。可在设置中更改快捷键或显示全部应用来清空隐藏列表。</p>
+<p>可能存储的本地设置包括 bundle 标识符、App 显示名称、音量百分比、静音状态、最后发现日期、更新日期、用于本地按输出设备混音设置的输出设备 UID，以及登录时启动、显示辅助进程、完成引导、启用混音、系统音频录制权限是否曾通过成功的本地 tap 启动确认以用于自动恢复等本地 App 偏好设置。</p>
 <h3>不会收集的数据</h3>
 <p>BunMixer 不会收集、保存、传输、上传、分析、转写或共享音频内容、音频录制、波形、浏览器 URL、窗口标题、用户账号、联系人、位置、广告标识符、转写文本或 App 使用统计。</p>
+<h3>Siri 与快捷指令（BunMixer 2.1 及更高版本）</h3>
+<p>使用这些可选操作时，macOS 会将操作和你指定的应用名称或音量传给 BunMixer。BunMixer 在本机匹配应用，按混音器的方式应用设置，并返回操作结果或整体状态。BunMixer 不接收语音录音，也不保存指令历史记录。Apple 可能在设备上或设备外处理 Siri 请求。你可以在系统设置中管理 Siri，在快捷指令中管理已存的快捷指令。 <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Apple 的 Siri 隐私说明</a></p>
 <h3>网络传输与第三方共享</h3>
 <p>BunMixer 不会通过网络传输 App 音频或设置，也不会与第三方共享音频、设置、标识符、使用数据、诊断信息或任何其他 App 数据。App 包含 PrivacyInfo.xcprivacy，声明未启用跟踪、无跟踪域、无收集的数据类型，并包含 UserDefaults 必需原因 API 声明。</p>
 <h3>删除与权限控制</h3>
-<p>删除 App 会移除沙盒容器。全部重置会停止活动处理，删除本地音量配置文件，并清除本地自动恢复权限确认。用户可以在系统设置中撤销系统音频录制权限，也可以通过暂停混音、全部重置或停用混音来停止处理。</p>
+<p>本地设置存储在 App 沙盒容器中；连同 App 一起移除其沙盒容器时，这些本地数据也会被移除。全部重置会停止活动处理，将内存中的 App 音量控制恢复为默认值，删除本地音量配置文件，并清除本地自动恢复权限确认。用户可以在系统设置中撤销系统音频录制权限，也可以通过暂停混音、全部重置或在 App 设置中停用混音来停止活动处理。</p>
 </article>
 </div>
 <div data-l="zh-Hant" id="zh-hant" lang="zh-Hant">
 <article class="gcard doc prose">
 <h2>繁體中文</h2>
 <h3>本機儲存的資料</h3>
-<p>BunMixer 只有在需要恢復非預設的各 App 音量或靜音選擇時，才會在 App 沙盒容器中儲存本機設定。可能儲存的設定包含 bundle 識別碼、App 顯示名稱、音量百分比、靜音狀態、最後偵測日期、更新日期、需要時的輸出裝置 UID，以及登入時啟動、顯示輔助程序、完成導覽、啟用混音、系統音訊錄製權限是否曾透過成功的本機 tap 啟動確認以用於自動恢復等偏好設定。</p>
+<p>BunMixer 僅在音量或靜音設定與預設值不同時將其存入本機設定檔。音量為 100% 且未靜音的 App 不會寫入設定檔。全域快速鍵設定和選單列中隱藏的 App 識別碼會另行儲存，全部重置後仍會保留。可在設定中更改快速鍵或顯示所有 App 以清空隱藏清單。</p>
+<p>可能儲存的本機設定包含 bundle 識別碼、App 顯示名稱、音量百分比、靜音狀態、最後偵測日期、更新日期、用於本機按輸出裝置混音設定的輸出裝置 UID，以及登入時啟動、顯示輔助程序、完成導覽、啟用混音、系統音訊錄製權限是否曾透過成功的本機 tap 啟動確認以用於自動恢復等本機 App 偏好設定。</p>
 <h3>不會收集的資料</h3>
 <p>BunMixer 不會收集、儲存、傳輸、上傳、分析、轉寫或分享音訊內容、音訊錄製、波形、瀏覽器 URL、視窗標題、使用者帳號、聯絡人、位置、廣告識別碼、轉寫文字或 App 使用統計。</p>
+<h3>Siri 與捷徑（BunMixer 2.1 或以上版本）</h3>
+<p>使用這些選用動作時，macOS 會將動作和你指定的 App 名稱或音量傳給 BunMixer。BunMixer 在本機比對 App，依混音器的方式套用設定，並回傳結果或整體狀態。BunMixer 不接收語音錄音，也不儲存指令記錄。Apple 可能在裝置上或裝置外處理 Siri 要求。你可以在系統設定中管理 Siri，在捷徑 App 中管理儲存的捷徑。 <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Apple 的 Siri 隱私權說明</a></p>
 <h3>網路傳輸與第三方分享</h3>
 <p>BunMixer 不會透過網路傳輸 App 音訊或設定，也不會與第三方分享音訊、設定、識別碼、使用資料、診斷資訊或任何其他 App 資料。App 包含 PrivacyInfo.xcprivacy，聲明未啟用追蹤、無追蹤網域、無收集的資料類型，並包含 UserDefaults 必要原因 API 聲明。</p>
 <h3>刪除與權限控制</h3>
-<p>刪除 App 會移除沙盒容器。全部重置會停止作用中處理，刪除本機音量設定檔，並清除本機自動恢復權限確認。使用者可以在系統設定中撤銷系統音訊錄製權限，也可以透過暫停混音、全部重置或停用混音來停止處理。</p>
+<p>本機設定儲存在 App 沙盒容器中；連同 App 一起移除其沙盒容器時，這些本機資料也會被移除。全部重置會停止作用中處理，將記憶體中的 App 音量控制恢復為預設值，刪除本機音量設定檔，並清除本機自動恢復權限確認。使用者可以在系統設定中撤銷系統音訊錄製權限，也可以透過暫停混音、全部重置或在 App 設定中停用混音來停止作用中處理。</p>
 </article>
 </div>
 <div data-l="es" id="es" lang="es">
 <article class="gcard doc prose">
 <h2>Español</h2>
 <h3>Datos almacenados localmente</h3>
-<p>BunMixer almacena ajustes locales en el contenedor sandbox solo cuando es necesario restaurar una elección de volumen o silencio por app que no sea la predeterminada. Estos ajustes pueden incluir identificador de bundle, nombre visible de la app, porcentaje de volumen, estado de silencio, fechas locales, UID del dispositivo de salida cuando sea necesario y preferencias como abrir al iniciar sesión, procesos auxiliares, introducción completada, mezcla activada y confirmación previa del permiso de Grabación de audio del sistema por un inicio local correcto de tap.</p>
+<p>BunMixer guarda en un perfil local los ajustes de volumen y silencio distintos de los predeterminados. Las apps al 100% y sin silenciar no figuran en él. Las preferencias de atajos globales y los identificadores de apps ocultas en la barra de menús se guardan aparte y se conservan tras restablecer todo. En Ajustes puedes cambiar los atajos y mostrar todas las apps para borrar la lista de ocultas.</p>
+<p>Los ajustes locales pueden incluir identificador de bundle, nombre visible de la app, porcentaje de volumen, estado de silencio, fecha de última detección, fecha de actualización, UID del dispositivo de salida cuando se necesita para ajustes locales por dispositivo, y preferencias locales como abrir al iniciar sesión, visibilidad de procesos auxiliares, finalización de introducción, activación de mezcla y si el permiso de Grabación de audio del sistema fue confirmado previamente por un inicio local correcto de tap para restauración automática.</p>
 <h3>Datos no recopilados</h3>
 <p>BunMixer no recopila, guarda, transmite, sube, analiza, transcribe ni comparte contenido de audio, grabaciones de audio, formas de onda, URL del navegador, títulos de ventanas, cuentas de usuario, contactos, ubicación, identificadores publicitarios, transcripciones ni estadísticas de uso.</p>
+<h3>Siri y Atajos (BunMixer 2.1 y posteriores)</h3>
+<p>Si usas estas acciones opcionales, macOS entrega a BunMixer la acción y el nombre de la app o el volumen que indiques. BunMixer busca la app en el Mac, aplica los mismos ajustes que el mezclador y devuelve el resultado o el estado general. No recibe grabaciones de voz ni guarda un historial de órdenes. Apple puede procesar las peticiones a Siri dentro o fuera del dispositivo. Gestiona Siri en Ajustes del Sistema y los atajos guardados en Atajos. <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Privacidad de Siri según Apple</a></p>
 <h3>Transferencia de red y terceros</h3>
 <p>BunMixer no transmite audio ni ajustes por la red y no comparte audio, ajustes, identificadores, datos de uso, diagnósticos ni otros datos con terceros. La app incluye PrivacyInfo.xcprivacy sin seguimiento, sin dominios de seguimiento, sin tipos de datos recopilados y con una declaración de motivo requerido de UserDefaults.</p>
 <h3>Eliminación y permisos</h3>
-<p>Eliminar la app elimina el contenedor sandbox. Restablecer todo detiene el procesamiento activo, elimina el perfil local de volumen y borra la confirmación local de permiso para restauración automática. Puedes revocar el permiso de Grabación de audio del sistema o detener el procesamiento con Pausar mezcla, Restablecer todo o desactivando la mezcla.</p>
+<p>Los ajustes locales se guardan en el contenedor sandbox de la app; al eliminar la app junto con su contenedor sandbox, también se eliminan esos datos locales. Restablecer todo detiene el procesamiento activo, devuelve los controles de volumen en memoria a sus valores predeterminados, elimina el archivo local de perfil de volumen y borra la confirmación local de permiso para restauración automática. Los usuarios pueden revocar el permiso de Grabación de audio del sistema en Ajustes del Sistema o detener el procesamiento activo con Pausar mezcla, Restablecer todo o desactivando la mezcla en los ajustes de la app.</p>
 </article>
 </div>
 <div data-l="de" id="de" lang="de">
 <article class="gcard doc prose">
 <h2>Deutsch</h2>
 <h3>Lokal gespeicherte Daten</h3>
-<p>BunMixer speichert lokale Einstellungen im Sandbox-Container nur, wenn eine vom Standard abweichende App-Lautstärke oder Stummschaltung wiederhergestellt werden muss. Dazu können Bundle-ID, App-Anzeigename, Lautstärkeprozent, Stummschaltungsstatus, lokale Datumswerte, Ausgabe-Geräte-UID bei Bedarf sowie Einstellungen wie Start bei Anmeldung, Hilfsprozesse, abgeschlossene Einführung, aktiviertes Mischen und eine zuvor durch erfolgreichen lokalen Tap-Start bestätigte Berechtigung für Systemaudioaufnahme gehören.</p>
+<p>BunMixer speichert nur vom Standard abweichende Lautstärke- und Stummschaltungswerte im lokalen Profil. Apps mit 100% Lautstärke ohne Stummschaltung haben keinen Profileintrag. Globale Tastenkürzel und Kennungen der in der Menüleiste ausgeblendeten Apps bleiben separat gespeichert, auch nach dem Zurücksetzen aller Regler. In den Einstellungen kannst du die Tastenkürzel ändern und alle Apps wieder einblenden, um die Liste zu leeren.</p>
+<p>Lokal gespeicherte Einstellungen können Bundle-ID, App-Anzeigename, Lautstärkeprozent, Stummschaltungsstatus, zuletzt gesehenes Datum, Aktualisierungsdatum, Ausgabe-Geräte-UID für lokale gerätebezogene Mixer-Einstellungen sowie lokale App-Einstellungen wie Start bei Anmeldung, Anzeige von Hilfsprozessen, abgeschlossene Einführung, aktiviertes Mischen und die Information enthalten, ob die Berechtigung für Systemaudioaufnahme zuvor durch einen erfolgreichen lokalen Tap-Start für automatische Wiederherstellung bestätigt wurde.</p>
 <h3>Nicht erfasste Daten</h3>
 <p>BunMixer erfasst, speichert, überträgt, lädt hoch, analysiert, transkribiert oder teilt keine Audioinhalte, Audioaufnahmen, Wellenformen, Browser-URLs, Fenstertitel, Benutzerkonten, Kontakte, Standorte, Werbekennungen, Transkripte oder Nutzungsstatistiken.</p>
+<h3>Siri und Kurzbefehle (ab BunMixer 2.1)</h3>
+<p>Bei diesen optionalen Aktionen übergibt macOS BunMixer die Aktion und den angegebenen App-Namen oder die Lautstärke. BunMixer gleicht den Namen lokal ab, übernimmt die Einstellungen wie im Mixer und meldet das Ergebnis oder den allgemeinen Status. BunMixer erhält keine Sprachaufnahmen und speichert keinen Befehlsverlauf. Apple kann Siri-Anfragen auf dem Gerät oder extern verarbeiten. Verwalte Siri in den Systemeinstellungen und gespeicherte Kurzbefehle in der App „Kurzbefehle“. <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Apples Datenschutzhinweise zu Siri</a></p>
 <h3>Netzwerkübertragung und Dritte</h3>
 <p>BunMixer überträgt kein App-Audio und keine Einstellungen über das Netzwerk und teilt keine Daten mit Dritten. Das App-Bundle enthält PrivacyInfo.xcprivacy mit deaktiviertem Tracking, keinen Tracking-Domains, keinen erfassten Datentypen und einer UserDefaults-Erklärung.</p>
 <h3>Löschen und Berechtigungen</h3>
-<p>Durch Löschen der App wird der Sandbox-Container entfernt. Alle zurücksetzen stoppt die Verarbeitung, löscht das lokale Lautstärkeprofil und entfernt die lokale Bestätigung für automatische Wiederherstellung. Du kannst die Berechtigung für Systemaudioaufnahme widerrufen oder Verarbeitung durch Mischen pausieren, Alle zurücksetzen oder Deaktivieren des Mischens stoppen.</p>
+<p>Lokale Einstellungen werden im Sandbox-Container der App gespeichert; wenn die App zusammen mit ihrem Sandbox-Container entfernt wird, werden diese lokalen Daten ebenfalls entfernt. Alle zurücksetzen stoppt die aktive Verarbeitung, setzt die App-Lautstärkesteuerungen im Speicher auf Standardwerte zurück, löscht die lokale Lautstärkeprofildatei und entfernt die lokale Bestätigung der Berechtigung für automatische Wiederherstellung. Benutzer können die Berechtigung für Systemaudioaufnahme in den Systemeinstellungen widerrufen oder aktive Verarbeitung durch Mischen pausieren, Alle zurücksetzen oder Deaktivieren des Mischens in den App-Einstellungen stoppen.</p>
 </article>
 </div>
 <div data-l="fr" id="fr" lang="fr">
 <article class="gcard doc prose">
 <h2>Français</h2>
 <h3>Données stockées localement</h3>
-<p>BunMixer stocke des réglages locaux dans le conteneur sandbox uniquement lorsqu'il faut restaurer un choix de volume ou de coupure du son par app qui n'est pas la valeur par défaut. Ces réglages peuvent inclure l'identifiant de bundle, le nom affiché, le pourcentage de volume, l'état de coupure, des dates locales, l'UID du périphérique de sortie si nécessaire, ainsi que des préférences comme le lancement à l'ouverture de session, les processus auxiliaires, l'introduction terminée, le mixage activé et la confirmation antérieure de l'autorisation d'enregistrement de l'audio système par un démarrage local réussi de tap.</p>
+<p>BunMixer conserve dans un profil local les réglages de volume et de sourdine qui diffèrent des valeurs par défaut. Les apps à 100 % sans sourdine n’y figurent pas. Les raccourcis clavier globaux et les identifiants des apps masquées dans la barre des menus restent enregistrés séparément après une réinitialisation générale. Dans Réglages, modifiez les raccourcis ou réaffichez toutes les apps pour effacer la liste des apps masquées.</p>
+<p>Les réglages locaux peuvent inclure l'identifiant de bundle, le nom affiché de l'app, le pourcentage de volume, l'état de coupure du son, la date de dernière détection, la date de mise à jour, l'UID du périphérique de sortie lorsque nécessaire pour les réglages locaux par périphérique, ainsi que des préférences locales comme le lancement à l'ouverture de session, l'affichage des processus auxiliaires, la fin de l'introduction, l'activation du mixage et le fait que l'autorisation d'enregistrement de l'audio système ait déjà été confirmée par un démarrage local réussi de tap pour la restauration automatique.</p>
 <h3>Données non collectées</h3>
 <p>BunMixer ne collecte, n'enregistre, ne transmet, ne téléverse, n'analyse, ne transcrit ni ne partage les contenus audio, enregistrements audio, formes d'onde, URL de navigateur, titres de fenêtres, comptes utilisateur, contacts, localisation, identifiants publicitaires, transcriptions ou statistiques d'utilisation.</p>
+<h3>Siri et Raccourcis (à partir de BunMixer 2.1)</h3>
+<p>Si vous utilisez ces actions facultatives, macOS transmet à BunMixer l’action et le nom de l’app ou le volume indiqué. BunMixer recherche l’app sur le Mac, applique les mêmes réglages que le mixeur et renvoie un résultat ou un état général. BunMixer ne reçoit aucun enregistrement vocal et ne conserve aucun historique des commandes. Apple peut traiter les requêtes Siri sur l’appareil ou à distance. Gérez Siri dans Réglages Système et vos raccourcis dans Raccourcis. <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Confidentialité de Siri chez Apple</a></p>
 <h3>Transfert réseau et tiers</h3>
 <p>BunMixer ne transmet pas l'audio des apps ni les réglages sur le réseau et ne partage pas de données avec des tiers. Le bundle inclut PrivacyInfo.xcprivacy avec le suivi désactivé, aucun domaine de suivi, aucun type de données collectées et une déclaration UserDefaults à raison requise.</p>
 <h3>Suppression et autorisations</h3>
-<p>La suppression de l'app supprime le conteneur sandbox. Tout réinitialiser arrête le traitement, supprime le profil local de volume et efface la confirmation locale pour la restauration automatique. Vous pouvez révoquer l'autorisation d'enregistrement de l'audio système ou arrêter le traitement avec Mettre le mixage en pause, Tout réinitialiser ou en désactivant le mixage.</p>
+<p>Les réglages locaux sont stockés dans le conteneur sandbox de l'app ; supprimer l'app avec son conteneur sandbox supprime également ces données locales. Tout réinitialiser arrête le traitement actif, rétablit les contrôles de volume en mémoire aux valeurs par défaut, supprime le fichier local de profil de volume et efface la confirmation locale d'autorisation pour la restauration automatique. Les utilisateurs peuvent révoquer l'autorisation d'enregistrement de l'audio système dans Réglages Système ou arrêter le traitement actif avec Mettre le mixage en pause, Tout réinitialiser, ou en désactivant le mixage dans les réglages de l'app.</p>
 </article>
 </div>
 </div>
